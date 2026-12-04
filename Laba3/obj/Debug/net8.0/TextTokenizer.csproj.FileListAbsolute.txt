@@ -1,0 +1,17 @@
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\Data\input.txt
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\Data\stopwords_en.txt
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\Data\stopwords_ru.txt
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\TextTokenizer.exe
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\TextTokenizer.deps.json
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\TextTokenizer.runtimeconfig.json
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\TextTokenizer.dll
+C:\Users\scalk\Downloads\Laba3\bin\Debug\net8.0\TextTokenizer.pdb
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\TextTokenizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\TextTokenizer.AssemblyInfoInputs.cache
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\TextTokenizer.AssemblyInfo.cs
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\TextTokenizer.csproj.CoreCompileInputs.cache
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\TextTokenizer.dll
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\refint\TextTokenizer.dll
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\TextTokenizer.pdb
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\TextTokenizer.genruntimeconfig.cache
+C:\Users\scalk\Downloads\Laba3\obj\Debug\net8.0\ref\TextTokenizer.dll
