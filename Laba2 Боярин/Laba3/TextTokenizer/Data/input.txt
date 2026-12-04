@@ -1,7 +1,0 @@
-Программирование — это искусство решать задачи с помощью компьютера. Что такое класс в языке C#? Класс описывает данные и поведение объектов. Объекты создаются на основе классов, и каждый объект имеет своё состояние!
-
-Как разделить ответственность между классами? Хороший класс решает одну задачу. А почему это важно? Потому что такой код проще читать, тестировать и изменять.
-
-Tokenization is the process of splitting text into small pieces called tokens. What is a token? A token can be a word, a punctuation mark or a whole sentence. Why do we remove stop words from the text? They appear very often, but they carry little meaning, don't they?
-
-Он сказал: "Привет, мир!" Мы ответили не сразу... Вы поняли?! Да.
