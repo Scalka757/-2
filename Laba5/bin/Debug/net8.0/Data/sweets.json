@@ -1,0 +1,10 @@
+[
+  { "type": "ChocolateCandy", "name": "Мишка на Севере", "weight": 12, "sugarPercent": 48, "caloriesPer100g": 540, "manufacturer": "Красный Октябрь", "cocoaPercent": 35, "hasFilling": true },
+  { "type": "ChocolateCandy", "name": "Трюфель тёмный", "weight": 15, "sugarPercent": 30, "caloriesPer100g": 560, "manufacturer": "Бабаевский", "cocoaPercent": 70, "hasFilling": true },
+  { "type": "Lollipop", "name": "Петушок на палочке", "weight": 20, "sugarPercent": 98, "caloriesPer100g": 390, "manufacturer": "Конфаэль", "flavor": "Вишня" },
+  { "type": "Lollipop", "name": "Леденец Ёлочка", "weight": 10, "sugarPercent": 96, "caloriesPer100g": 385, "manufacturer": "Конфаэль", "flavor": "Мята" },
+  { "type": "Caramel", "name": "Карамель Снежинка", "weight": 8, "sugarPercent": 85, "caloriesPer100g": 370, "manufacturer": "Рот Фронт", "filling": "Яблочное повидло" },
+  { "type": "ChocolateBar", "name": "Шоколад молочный", "weight": 50, "sugarPercent": 52, "caloriesPer100g": 535, "manufacturer": "Алёнка", "cocoaPercent": 32 },
+  { "type": "Marshmallow", "name": "Зефир ванильный", "weight": 30, "sugarPercent": 70, "caloriesPer100g": 300, "manufacturer": "Белёвская пастила", "isGlazed": false },
+  { "type": "Cookie", "name": "Печенье Новогоднее", "weight": 25, "sugarPercent": 24, "caloriesPer100g": 450, "manufacturer": "Юбилейное", "hasGlaze": true }
+]
