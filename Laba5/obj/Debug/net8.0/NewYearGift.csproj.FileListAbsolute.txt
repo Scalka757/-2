@@ -1,0 +1,15 @@
+C:\Users\scalk\Downloads\NewYearGift\Laba5\bin\Debug\net8.0\Data\sweets.json
+C:\Users\scalk\Downloads\NewYearGift\Laba5\bin\Debug\net8.0\NewYearGift.exe
+C:\Users\scalk\Downloads\NewYearGift\Laba5\bin\Debug\net8.0\NewYearGift.deps.json
+C:\Users\scalk\Downloads\NewYearGift\Laba5\bin\Debug\net8.0\NewYearGift.runtimeconfig.json
+C:\Users\scalk\Downloads\NewYearGift\Laba5\bin\Debug\net8.0\NewYearGift.dll
+C:\Users\scalk\Downloads\NewYearGift\Laba5\bin\Debug\net8.0\NewYearGift.pdb
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\NewYearGift.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\NewYearGift.AssemblyInfoInputs.cache
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\NewYearGift.AssemblyInfo.cs
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\NewYearGift.csproj.CoreCompileInputs.cache
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\NewYearGift.dll
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\refint\NewYearGift.dll
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\NewYearGift.pdb
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\NewYearGift.genruntimeconfig.cache
+C:\Users\scalk\Downloads\NewYearGift\Laba5\obj\Debug\net8.0\ref\NewYearGift.dll
