@@ -1,0 +1,17 @@
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\bin\Debug\net8.0\ServiceLayer.deps.json
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\bin\Debug\net8.0\ServiceLayer.dll
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\bin\Debug\net8.0\ServiceLayer.pdb
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\bin\Debug\net8.0\BusinessObjects.dll
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\bin\Debug\net8.0\DataLayer.dll
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\bin\Debug\net8.0\BusinessObjects.pdb
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\bin\Debug\net8.0\DataLayer.pdb
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceLayer.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceLayer.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceLayer.AssemblyInfo.cs
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceLayer.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceL.3037F684.Up2Date
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceLayer.dll
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\refint\ServiceLayer.dll
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ServiceLayer.pdb
+C:\Users\Admin\Downloads\HospitalApp\Laba6\ServiceLayer\obj\Debug\net8.0\ref\ServiceLayer.dll
