@@ -1,0 +1,182 @@
+{
+  "Departments": [
+    {
+      "Name": "\u041A\u0430\u0440\u0434\u0438\u043E\u043B\u043E\u0433\u0438\u0447\u0435\u0441\u043A\u043E\u0435",
+      "Id": "09f8149b-c868-490d-909d-1c0be924afcc"
+    },
+    {
+      "Name": "\u0425\u0438\u0440\u0443\u0440\u0433\u0438\u0447\u0435\u0441\u043A\u043E\u0435",
+      "Id": "b5bbf111-3522-40dc-8675-ade6a2beadaf"
+    },
+    {
+      "Name": "\u041D\u0435\u0432\u0440\u043E\u043B\u043E\u0433\u0438\u0447\u0435\u0441\u043A\u043E\u0435",
+      "Id": "602177d5-a3e1-4af1-aee8-316ad74479cf"
+    }
+  ],
+  "Doctors": [
+    {
+      "Specialty": "\u0422\u0435\u0440\u0430\u043F\u0435\u0432\u0442 (\u043F\u0440\u0438\u0451\u043C\u043D\u043E\u0435 \u043E\u0442\u0434\u0435\u043B\u0435\u043D\u0438\u0435)",
+      "DepartmentId": null,
+      "IsOnDuty": true,
+      "Role": "\u0412\u0440\u0430\u0447",
+      "LastName": "\u0414\u0435\u0436\u0443\u0440\u043D\u044B\u0439",
+      "FirstName": "\u0410\u043D\u0434\u0440\u0435\u0439",
+      "MiddleName": "\u041F\u0435\u0442\u0440\u043E\u0432\u0438\u0447",
+      "FullName": "\u0414\u0435\u0436\u0443\u0440\u043D\u044B\u0439 \u0410\u043D\u0434\u0440\u0435\u0439 \u041F\u0435\u0442\u0440\u043E\u0432\u0438\u0447",
+      "Id": "93e0bf75-ef77-4c06-a9e4-599673e2d600"
+    },
+    {
+      "Specialty": "\u041A\u0430\u0440\u0434\u0438\u043E\u043B\u043E\u0433",
+      "DepartmentId": "09f8149b-c868-490d-909d-1c0be924afcc",
+      "IsOnDuty": false,
+      "Role": "\u0412\u0440\u0430\u0447",
+      "LastName": "\u0418\u0432\u0430\u043D\u043E\u0432",
+      "FirstName": "\u0421\u0435\u0440\u0433\u0435\u0439",
+      "MiddleName": "\u0418\u0432\u0430\u043D\u043E\u0432\u0438\u0447",
+      "FullName": "\u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0435\u0440\u0433\u0435\u0439 \u0418\u0432\u0430\u043D\u043E\u0432\u0438\u0447",
+      "Id": "b93a33cf-14a8-4ee4-836e-2c2632bf092e"
+    },
+    {
+      "Specialty": "\u041A\u0430\u0440\u0434\u0438\u043E\u043B\u043E\u0433",
+      "DepartmentId": "09f8149b-c868-490d-909d-1c0be924afcc",
+      "IsOnDuty": false,
+      "Role": "\u0412\u0440\u0430\u0447",
+      "LastName": "\u041F\u0435\u0442\u0440\u043E\u0432\u0430",
+      "FirstName": "\u041E\u043B\u044C\u0433\u0430",
+      "MiddleName": "\u041D\u0438\u043A\u043E\u043B\u0430\u0435\u0432\u043D\u0430",
+      "FullName": "\u041F\u0435\u0442\u0440\u043E\u0432\u0430 \u041E\u043B\u044C\u0433\u0430 \u041D\u0438\u043A\u043E\u043B\u0430\u0435\u0432\u043D\u0430",
+      "Id": "29f27778-ba4d-45a1-b7fe-3aaa3bbaec09"
+    },
+    {
+      "Specialty": "\u0425\u0438\u0440\u0443\u0440\u0433",
+      "DepartmentId": "b5bbf111-3522-40dc-8675-ade6a2beadaf",
+      "IsOnDuty": false,
+      "Role": "\u0412\u0440\u0430\u0447",
+      "LastName": "\u0421\u0438\u0434\u043E\u0440\u043E\u0432",
+      "FirstName": "\u0412\u0438\u043A\u0442\u043E\u0440",
+      "MiddleName": "\u041F\u0430\u0432\u043B\u043E\u0432\u0438\u0447",
+      "FullName": "\u0421\u0438\u0434\u043E\u0440\u043E\u0432 \u0412\u0438\u043A\u0442\u043E\u0440 \u041F\u0430\u0432\u043B\u043E\u0432\u0438\u0447",
+      "Id": "5a4a853e-0b1d-4941-bcd4-c0bdc34e3df8"
+    },
+    {
+      "Specialty": "\u041D\u0435\u0432\u0440\u043E\u043B\u043E\u0433",
+      "DepartmentId": "602177d5-a3e1-4af1-aee8-316ad74479cf",
+      "IsOnDuty": false,
+      "Role": "\u0412\u0440\u0430\u0447",
+      "LastName": "\u041A\u043E\u0437\u043B\u043E\u0432\u0430",
+      "FirstName": "\u041C\u0430\u0440\u0438\u044F",
+      "MiddleName": "\u0410\u043B\u0435\u043A\u0441\u0435\u0435\u0432\u043D\u0430",
+      "FullName": "\u041A\u043E\u0437\u043B\u043E\u0432\u0430 \u041C\u0430\u0440\u0438\u044F \u0410\u043B\u0435\u043A\u0441\u0435\u0435\u0432\u043D\u0430",
+      "Id": "2078fc4a-c800-4637-8b68-208bb0d9f412"
+    }
+  ],
+  "Nurses": [
+    {
+      "DepartmentId": "09f8149b-c868-490d-909d-1c0be924afcc",
+      "Role": "\u041C\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u0430",
+      "LastName": "\u0421\u043C\u0438\u0440\u043D\u043E\u0432\u0430",
+      "FirstName": "\u0410\u043D\u043D\u0430",
+      "MiddleName": "\u0418\u0432\u0430\u043D\u043E\u0432\u043D\u0430",
+      "FullName": "\u0421\u043C\u0438\u0440\u043D\u043E\u0432\u0430 \u0410\u043D\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432\u043D\u0430",
+      "Id": "2f14c5c0-13c1-41bd-accd-dd4f85de68f2"
+    },
+    {
+      "DepartmentId": "b5bbf111-3522-40dc-8675-ade6a2beadaf",
+      "Role": "\u041C\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u0430",
+      "LastName": "\u041E\u0440\u043B\u043E\u0432\u0430",
+      "FirstName": "\u0415\u043B\u0435\u043D\u0430",
+      "MiddleName": "\u0421\u0435\u0440\u0433\u0435\u0435\u0432\u043D\u0430",
+      "FullName": "\u041E\u0440\u043B\u043E\u0432\u0430 \u0415\u043B\u0435\u043D\u0430 \u0421\u0435\u0440\u0433\u0435\u0435\u0432\u043D\u0430",
+      "Id": "c195584d-8f54-4374-b89b-2bbf46a1338d"
+    },
+    {
+      "DepartmentId": "602177d5-a3e1-4af1-aee8-316ad74479cf",
+      "Role": "\u041C\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u0430",
+      "LastName": "\u0412\u043E\u043B\u043A\u043E\u0432\u0430",
+      "FirstName": "\u041D\u0430\u0442\u0430\u043B\u044C\u044F",
+      "MiddleName": "\u0414\u043C\u0438\u0442\u0440\u0438\u0435\u0432\u043D\u0430",
+      "FullName": "\u0412\u043E\u043B\u043A\u043E\u0432\u0430 \u041D\u0430\u0442\u0430\u043B\u044C\u044F \u0414\u043C\u0438\u0442\u0440\u0438\u0435\u0432\u043D\u0430",
+      "Id": "19a5b255-d233-4ef9-8ed8-030dba525ecd"
+    }
+  ],
+  "Patients": [
+    {
+      "BirthDate": "1996-12-21T00:00:00+02:00",
+      "Gender": "Male",
+      "Address": "\u044B\u0430\u0432\u0430",
+      "Phone": "33",
+      "PassportNumber": "\u044B\u0432\u0430\u044B\u0432\u0430",
+      "Age": 30,
+      "LastName": "\u0420\u043B\u043E\u0432",
+      "FirstName": "\u0432\u044B\u0430\u044B\u0432",
+      "MiddleName": "\u0430\u044B\u0432\u0430\u044B\u0432",
+      "FullName": "\u0420\u043B\u043E\u0432 \u0432\u044B\u0430\u044B\u0432 \u0430\u044B\u0432\u0430\u044B\u0432",
+      "Id": "0830cddb-3f5d-42dc-bc73-dbc11d9e324b"
+    },
+    {
+      "BirthDate": "1996-12-21T00:00:00+02:00",
+      "Gender": "Male",
+      "Address": "\u044B\u0432\u0430\u044B\u0432\u0430",
+      "Phone": "",
+      "PassportNumber": "",
+      "Age": 30,
+      "LastName": "\u044B\u0432\u0430\u044B",
+      "FirstName": "\u044B\u0432\u0430\u044B",
+      "MiddleName": "\u044B\u0432\u0430\u044B",
+      "FullName": "\u044B\u0432\u0430\u044B \u044B\u0432\u0430\u044B \u044B\u0432\u0430\u044B",
+      "Id": "9ee90c08-d5dd-4ebf-98e3-25700107b69c"
+    }
+  ],
+  "Records": [
+    {
+      "PatientId": "0830cddb-3f5d-42dc-bc73-dbc11d9e324b",
+      "DutyDoctorId": "93e0bf75-ef77-4c06-a9e4-599673e2d600",
+      "AdmissionDate": "2026-12-21T02:41:19.9699598+03:00",
+      "AdmissionDiagnosis": "\u0415\u0431\u043B\u043E",
+      "InitialExamination": "",
+      "DepartmentId": null,
+      "AttendingDoctorId": null,
+      "Treatment": {
+        "Prescriptions": []
+      },
+      "DischargeDate": null,
+      "IsDischarged": false,
+      "Journal": [],
+      "Id": "174cd24a-f074-4d18-8600-021a5b74fe51"
+    },
+    {
+      "PatientId": "9ee90c08-d5dd-4ebf-98e3-25700107b69c",
+      "DutyDoctorId": "93e0bf75-ef77-4c06-a9e4-599673e2d600",
+      "AdmissionDate": "2026-12-21T02:49:26.6963953+03:00",
+      "AdmissionDiagnosis": "\u0425\u0443\u0439\u043B\u043E",
+      "InitialExamination": "",
+      "DepartmentId": "09f8149b-c868-490d-909d-1c0be924afcc",
+      "AttendingDoctorId": "b93a33cf-14a8-4ee4-836e-2c2632bf092e",
+      "Treatment": {
+        "Prescriptions": [
+          {
+            "$type": "injection",
+            "Drug": "\u0421\u041F\u0438\u0434",
+            "Count": 99,
+            "Kind": "Medication",
+            "KindName": "\u0418\u043D\u044A\u0435\u043A\u0446\u0438\u044F",
+            "Description": "\u0421\u041F\u0438\u0434, 99 \u0438\u043D\u044A\u0435\u043A\u0446.",
+            "PrescribedAt": "2026-12-21T02:49:44.6899736+03:00",
+            "IsDone": true,
+            "DoneAt": "2026-12-21T02:49:54.3388773+03:00",
+            "ExecutorId": "2f14c5c0-13c1-41bd-accd-dd4f85de68f2",
+            "ExecutorName": "\u0421\u043C\u0438\u0440\u043D\u043E\u0432\u0430 \u0410\u043D\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432\u043D\u0430",
+            "Result": "\u0421\u0434\u043E\u0445",
+            "Id": "7ac6c374-c67b-4601-9783-13b98f9936e9"
+          }
+        ]
+      },
+      "DischargeDate": "2026-12-21T02:49:58.0260767+03:00",
+      "IsDischarged": true,
+      "Journal": [
+        "21.12.2026 02:49 \u2014 \u0418\u043D\u044A\u0435\u043A\u0446\u0438\u044F: \u0421\u041F\u0438\u0434, 99 \u0438\u043D\u044A\u0435\u043A\u0446. \u2014 \u0432\u044B\u043F\u043E\u043B\u043D\u0438\u043B(\u0430): \u0421\u043C\u0438\u0440\u043D\u043E\u0432\u0430 \u0410\u043D\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432\u043D\u0430 (\u041C\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u0430); \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442: \u0421\u0434\u043E\u0445"
+      ],
+      "Id": "be7f02e8-2f6f-4ec7-a955-ad129b832c49"
+    }
+  ]
+}
