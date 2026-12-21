@@ -1,0 +1,24 @@
+@model Post
+
+<div class="card h-100 shadow-sm border-0">
+    @if (Model.Category is not null)
+    {
+        <div class="card-header bg-white border-0 pt-3 pb-0">
+            <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">@Model.Category.Name</span>
+        </div>
+    }
+    <div class="card-body d-flex flex-column">
+        <h5 class="card-title">
+            <a class="text-decoration-none link-dark"
+               asp-controller="Posts" asp-action="Details" asp-route-id="@Model.Id">@Model.Title</a>
+        </h5>
+        <p class="card-text flex-grow-1 text-body-secondary">@Model.Summary</p>
+        <div class="text-muted small d-flex flex-wrap gap-2 mt-2">
+            <span>@Model.Author</span>
+            <span>·</span>
+            <span>@Model.CreatedAt.ToLocalTime().ToString("dd.MM.yyyy")</span>
+            <span>·</span>
+            <span>@Model.Views просмотров</span>
+        </div>
+    </div>
+</div>

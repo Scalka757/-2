@@ -1,0 +1,66 @@
+@model List<ContactMessage>
+@{
+    ViewData["Title"] = "Сообщения";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="h3 mb-0">Сообщения обратной связи</h1>
+    <a class="btn btn-outline-secondary" asp-controller="Admin" asp-action="Index">Назад в панель</a>
+</div>
+
+@if (Model.Count == 0)
+{
+    <div class="alert alert-secondary">Сообщений пока нет.</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Дата</th>
+                    <th>Отправитель</th>
+                    <th>Сообщение</th>
+                    <th>Статус</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var message in Model)
+                {
+                    <tr class="@(message.IsRead ? null : "table-warning")">
+                        <td class="text-muted text-nowrap">@message.CreatedAt.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</td>
+                        <td>
+                            <div><strong>@message.Name</strong></div>
+                            <div class="text-muted small">@message.Email</div>
+                        </td>
+                        <td>@message.Message</td>
+                        <td>
+                            @if (message.IsRead)
+                            {
+                                <span class="badge bg-secondary">прочитано</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">новое</span>
+                            }
+                        </td>
+                        <td class="text-end text-nowrap">
+                            <form asp-controller="Admin" asp-action="ToggleRead" method="post" class="d-inline">
+                                <input type="hidden" name="id" value="@message.Id" />
+                                <button type="submit" class="btn btn-sm btn-outline-secondary">
+                                    @(message.IsRead ? "Отметить непрочитанным" : "Прочитано")
+                                </button>
+                            </form>
+                            <form asp-controller="Admin" asp-action="DeleteMessage" method="post" class="d-inline"
+                                  onsubmit="return confirm('Удалить сообщение?');">
+                                <input type="hidden" name="id" value="@message.Id" />
+                                <button type="submit" class="btn btn-sm btn-outline-danger">Удалить</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

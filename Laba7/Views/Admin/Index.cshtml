@@ -1,0 +1,109 @@
+@model AdminIndexViewModel
+@{
+    ViewData["Title"] = "Панель редактора";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="h3 mb-0">Панель редактора</h1>
+    <div>
+        <a class="btn btn-primary" asp-controller="Posts" asp-action="Create">Новая статья</a>
+        <a class="btn btn-outline-secondary" asp-controller="Admin" asp-action="Messages">Сообщения</a>
+    </div>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-6 col-md-3">
+        <div class="card border-0 shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="display-6 fw-bold text-primary">@Model.PostCount</div>
+                <div class="text-muted">всего статей</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-md-3">
+        <div class="card border-0 shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="display-6 fw-bold text-success">@Model.PublishedCount</div>
+                <div class="text-muted">опубликовано</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-md-3">
+        <div class="card border-0 shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="display-6 fw-bold text-primary">@Model.CommentCount</div>
+                <div class="text-muted">комментариев</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-md-3">
+        <div class="card border-0 shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="display-6 fw-bold text-danger">@Model.UnreadMessages</div>
+                <div class="text-muted">новых сообщений</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <h2 class="h5 mb-3">Последние статьи</h2>
+        <div class="table-responsive">
+            <table class="table align-middle">
+                <thead>
+                    <tr>
+                        <th>Заголовок</th>
+                        <th>Категория</th>
+                        <th>Дата</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var post in Model.RecentPosts)
+                    {
+                        <tr>
+                            <td>
+                                <a asp-controller="Posts" asp-action="Details" asp-route-id="@post.Id">@post.Title</a>
+                                @if (!post.IsPublished)
+                                {
+                                    <span class="badge bg-secondary ms-1">черновик</span>
+                                }
+                            </td>
+                            <td class="text-muted">@(post.Category?.Name ?? "—")</td>
+                            <td class="text-muted">@post.CreatedAt.ToLocalTime().ToString("dd.MM.yyyy")</td>
+                            <td class="text-end">
+                                <a class="btn btn-sm btn-outline-secondary" asp-controller="Posts" asp-action="Edit" asp-route-id="@post.Id">Изменить</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <h2 class="h5 mb-3">Последние сообщения</h2>
+        <div class="list-group">
+            @if (Model.LatestMessages.Count == 0)
+            {
+                <div class="list-group-item text-muted">Сообщений пока нет.</div>
+            }
+            @foreach (var message in Model.LatestMessages)
+            {
+                <div class="list-group-item">
+                    <div class="d-flex justify-content-between">
+                        <strong>@message.Name</strong>
+                        @if (!message.IsRead)
+                        {
+                            <span class="badge bg-danger">новое</span>
+                        }
+                    </div>
+                    <div class="text-muted small">@message.Email</div>
+                    <div>@message.Message</div>
+                </div>
+            }
+        </div>
+        <a class="btn btn-link px-0" asp-controller="Admin" asp-action="Messages">Все сообщения</a>
+    </div>
+</div>

@@ -1,0 +1,62 @@
+@{
+    ViewData["Title"] = "О сайте";
+}
+
+<h1 class="h3 mb-4">О проекте</h1>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <p>
+            <strong>DevNotes</strong> — учебный веб-сайт с бэкендом на C#. Это типичный
+            блог: статьи с категориями, комментарии, форма обратной связи и панель
+            редактора с полным набором операций создания, чтения, изменения и удаления
+            записей (CRUD).
+        </p>
+        <p>
+            Приложение построено по схеме MVC: контроллер принимает запрос, модель
+            описывает данные, а представление Razor формирует HTML. Данные хранятся в
+            базе SQLite через Entity Framework Core, поэтому сайт запускается одной
+            командой и не требует отдельного сервера базы данных.
+        </p>
+        <h2 class="h5 mt-4">Что реализовано</h2>
+        <ul>
+            <li>маршрутизация и контроллеры ASP.NET Core MVC;</li>
+            <li>работа с базой данных через EF Core (LINQ, связи, каскадное удаление);</li>
+            <li>CRUD для статей и управление категориями;</li>
+            <li>комментирование статей и форма обратной связи с валидацией;</li>
+            <li>аутентификация редактора по cookie и защита разделов через <code>[Authorize]</code>;</li>
+            <li>JSON API для чтения статей, категорий и статистики;</li>
+            <li>адаптивная вёрстка на Bootstrap.</li>
+        </ul>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="card border-0 shadow-sm">
+            <div class="card-header bg-white fw-semibold">Технологии</div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between"><span>Платформа</span><span class="text-muted">.NET 10</span></li>
+                <li class="list-group-item d-flex justify-content-between"><span>Фреймворк</span><span class="text-muted">ASP.NET Core MVC</span></li>
+                <li class="list-group-item d-flex justify-content-between"><span>ORM</span><span class="text-muted">Entity Framework Core</span></li>
+                <li class="list-group-item d-flex justify-content-between"><span>База данных</span><span class="text-muted">SQLite</span></li>
+                <li class="list-group-item d-flex justify-content-between"><span>Вёрстка</span><span class="text-muted">Bootstrap 5</span></li>
+                <li class="list-group-item d-flex justify-content-between"><span>Аутентификация</span><span class="text-muted">Cookie</span></li>
+            </ul>
+        </div>
+
+        <div class="card border-0 shadow-sm mt-4">
+            <div class="card-header bg-white fw-semibold">О работе</div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between gap-3">
+                    <span>Учебное заведение</span>
+                    <span class="text-muted text-end">Учреждение образования «Гродненский государственный университет имени Янки Купалы»</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between gap-3">
+                    <span>Адрес</span>
+                    <span class="text-muted text-end">230023, г. Гродно, ул. Ожешко, 22</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between"><span>Группа</span><span class="text-muted">СДП-КБ-251</span></li>
+                <li class="list-group-item d-flex justify-content-between"><span>Выполнил</span><span class="text-muted">Романчук Вячеслав Маркович</span></li>
+            </ul>
+        </div>
+    </div>
+</div>

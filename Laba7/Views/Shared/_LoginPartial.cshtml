@@ -1,0 +1,24 @@
+@if (User.Identity?.IsAuthenticated == true)
+{
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Admin" asp-action="Index">Панель</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Posts" asp-action="Create">Новая статья</a>
+        </li>
+        <li class="nav-item">
+            <form asp-controller="Account" asp-action="Logout" method="post" class="d-flex">
+                <button type="submit" class="btn btn-link nav-link border-0">Выйти (@User.Identity!.Name)</button>
+            </form>
+        </li>
+    </ul>
+}
+else
+{
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Account" asp-action="Login">Вход для редактора</a>
+        </li>
+    </ul>
+}

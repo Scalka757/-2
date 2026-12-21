@@ -1,0 +1,32 @@
+@model PostsIndexViewModel
+@{
+    var data = new Dictionary<string, string>();
+    if (Model.CategoryId is > 0)
+    {
+        data["categoryId"] = Model.CategoryId.Value.ToString();
+    }
+    if (!string.IsNullOrWhiteSpace(Model.Search))
+    {
+        data["search"] = Model.Search!;
+    }
+}
+
+@if (Model.TotalPages > 1)
+{
+    <nav aria-label="Постраничный вывод">
+        <ul class="pagination justify-content-center">
+            <li class="page-item @(Model.HasPrevious ? null : "disabled")">
+                <a class="page-link" asp-action="Index" asp-all-route-data="data" asp-route-page="@(Model.Page - 1)">Назад</a>
+            </li>
+            @for (var i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.Page ? "active" : null)">
+                    <a class="page-link" asp-action="Index" asp-all-route-data="data" asp-route-page="@i">@i</a>
+                </li>
+            }
+            <li class="page-item @(Model.HasNext ? null : "disabled")">
+                <a class="page-link" asp-action="Index" asp-all-route-data="data" asp-route-page="@(Model.Page + 1)">Вперёд</a>
+            </li>
+        </ul>
+    </nav>
+}

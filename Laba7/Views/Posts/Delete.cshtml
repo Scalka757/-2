@@ -1,0 +1,28 @@
+@model Post
+@{
+    ViewData["Title"] = "Удаление статьи";
+}
+
+<h1 class="h3 mb-4">Удаление статьи</h1>
+
+<div class="alert alert-danger">
+    Вы собираетесь удалить статью. Это действие необратимо, вместе со статьёй
+    удалятся её комментарии.
+</div>
+
+<div class="card border-0 shadow-sm mb-4">
+    <div class="card-body">
+        <h2 class="h5">@Model.Title</h2>
+        @if (Model.Category is not null)
+        {
+            <div class="text-muted mb-2">Категория: @Model.Category.Name</div>
+        }
+        <p class="mb-0">@Model.Summary</p>
+    </div>
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Удалить</button>
+    <a class="btn btn-outline-secondary" asp-action="Details" asp-route-id="@Model.Id">Отмена</a>
+</form>

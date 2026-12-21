@@ -1,0 +1,83 @@
+﻿@model HomeIndexViewModel
+@{
+    ViewData["Title"] = "Главная";
+}
+
+<section class="p-4 p-md-5 mb-4 rounded-3 bg-dark text-white">
+    <div class="col-lg-9">
+        <h1 class="display-6 fw-bold">DevNotes</h1>
+        <p class="lead mb-4">
+            Учебный блог о разработке на C# и ASP.NET Core: статьи, примеры кода
+            и разбор типовых задач. Сайт работает на реальном бэкенде с базой данных.
+        </p>
+        <a class="btn btn-primary btn-lg me-2" asp-controller="Posts" asp-action="Index">Читать статьи</a>
+        <a class="btn btn-outline-light btn-lg" asp-controller="Home" asp-action="Contact">Написать нам</a>
+    </div>
+</section>
+
+<div class="row text-center g-3 mb-5">
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+                <div class="display-6 fw-bold text-primary">@Model.PostCount</div>
+                <div class="text-muted">статей в блоге</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+                <div class="display-6 fw-bold text-primary">@Model.CommentCount</div>
+                <div class="text-muted">комментариев</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+                <div class="display-6 fw-bold text-primary">@Model.CategoryCount</div>
+                <div class="text-muted">категорий</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-5">
+    <div class="col-lg-8">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="h4 mb-0">Свежие статьи</h2>
+            <a class="btn btn-sm btn-outline-secondary" asp-controller="Posts" asp-action="Index">Все статьи</a>
+        </div>
+        <div class="row g-4">
+            @foreach (var post in Model.Latest)
+            {
+                <div class="col-md-6">
+                    <partial name="_PostCard" model="post" />
+                </div>
+            }
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <h2 class="h4 mb-3">Популярное</h2>
+        <ol class="list-group list-group-numbered mb-4">
+            @foreach (var post in Model.Popular)
+            {
+                <li class="list-group-item d-flex justify-content-between align-items-start">
+                    <a class="text-decoration-none stretched-link"
+                       asp-controller="Posts" asp-action="Details" asp-route-id="@post.Id">@post.Title</a>
+                    <span class="badge bg-secondary rounded-pill ms-2">@post.Views</span>
+                </li>
+            }
+        </ol>
+
+        <h2 class="h4 mb-3">Категории</h2>
+        <div class="d-flex flex-wrap gap-2">
+            @foreach (var category in Model.Categories)
+            {
+                <a class="btn btn-sm btn-outline-primary"
+                   asp-controller="Posts" asp-action="Index" asp-route-categoryId="@category.Id">@category.Name</a>
+            }
+        </div>
+    </div>
+</div>

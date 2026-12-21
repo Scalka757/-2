@@ -1,0 +1,113 @@
+@model PostDetailsViewModel
+@{
+    ViewData["Title"] = Model.Post.Title;
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Главная</a></li>
+        <li class="breadcrumb-item"><a asp-action="Index">Статьи</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@Model.Post.Title</li>
+    </ol>
+</nav>
+
+<article class="mb-5">
+    <h1 class="h2 mb-3">@Model.Post.Title</h1>
+
+    <div class="d-flex flex-wrap align-items-center gap-3 text-muted mb-4">
+        <span>@Model.Post.Author</span>
+        <span>@Model.Post.CreatedAt.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</span>
+        <span>@Model.Post.Views просмотров</span>
+        @if (Model.Post.Category is not null)
+        {
+            <a class="badge rounded-pill bg-primary-subtle text-primary-emphasis text-decoration-none"
+               asp-action="Index" asp-route-categoryId="@Model.Post.CategoryId">@Model.Post.Category.Name</a>
+        }
+        @if (Model.Post.UpdatedAt is not null)
+        {
+            <span class="fst-italic">изменено @Model.Post.UpdatedAt.Value.ToLocalTime().ToString("dd.MM.yyyy")</span>
+        }
+    </div>
+
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <div class="mb-4">
+            <a class="btn btn-sm btn-outline-secondary" asp-action="Edit" asp-route-id="@Model.Post.Id">Редактировать</a>
+            <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@Model.Post.Id">Удалить</a>
+        </div>
+    }
+
+    <div class="fs-5">
+        @foreach (var paragraph in Model.Post.Content.Split("\n\n", StringSplitOptions.RemoveEmptyEntries))
+        {
+            <p>@paragraph.Trim()</p>
+        }
+    </div>
+</article>
+
+@if (Model.Related.Count > 0)
+{
+    <section class="mb-5">
+        <h2 class="h4 mb-3">Похожие статьи</h2>
+        <div class="row g-4">
+            @foreach (var post in Model.Related)
+            {
+                <div class="col-md-4">
+                    <partial name="_PostCard" model="post" />
+                </div>
+            }
+        </div>
+    </section>
+}
+
+<section>
+    <h2 class="h4 mb-3">Комментарии (@Model.Post.Comments.Count)</h2>
+
+    @if (Model.Post.Comments.Count == 0)
+    {
+        <p class="text-muted">Комментариев пока нет. Будьте первым!</p>
+    }
+    else
+    {
+        <div class="list-group mb-4">
+            @foreach (var comment in Model.Post.Comments)
+            {
+                <div class="list-group-item">
+                    <div class="d-flex justify-content-between">
+                        <strong>@comment.AuthorName</strong>
+                        <small class="text-muted">@comment.CreatedAt.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</small>
+                    </div>
+                    <div>@comment.Text</div>
+                </div>
+            }
+        </div>
+    }
+
+    <div class="card border-0 shadow-sm">
+        <div class="card-body">
+            <h3 class="h5">Оставить комментарий</h3>
+            <form asp-action="AddComment" method="post">
+                <input type="hidden" asp-for="NewComment.PostId" />
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label asp-for="NewComment.AuthorName" class="form-label"></label>
+                    <input asp-for="NewComment.AuthorName" class="form-control" />
+                    <span asp-validation-for="NewComment.AuthorName" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="NewComment.Text" class="form-label"></label>
+                    <textarea asp-for="NewComment.Text" class="form-control" rows="3"></textarea>
+                    <span asp-validation-for="NewComment.Text" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Отправить</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

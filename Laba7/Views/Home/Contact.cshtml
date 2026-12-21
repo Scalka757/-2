@@ -1,0 +1,61 @@
+@model ContactMessage
+@{
+    ViewData["Title"] = "Контакты";
+}
+
+<h1 class="h3 mb-4">Обратная связь</h1>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <p class="text-muted">
+                    Есть вопрос или предложение? Заполните форму — сообщение сохранится
+                    в базе данных и появится в панели редактора.
+                </p>
+                <form asp-controller="Home" asp-action="Contact" method="post" novalidate>
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="Name" class="form-label"></label>
+                        <input asp-for="Name" class="form-control" placeholder="Как к вам обращаться" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Email" class="form-label"></label>
+                        <input asp-for="Email" class="form-control" placeholder="name@example.com" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Message" class="form-label"></label>
+                        <textarea asp-for="Message" class="form-control" rows="5" placeholder="Текст сообщения"></textarea>
+                        <span asp-validation-for="Message" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="card border-0 shadow-sm mb-3">
+            <div class="card-body">
+                <h2 class="h5">Как с нами связаться</h2>
+                <p class="mb-1"><strong>E-mail:</strong> devnotes@example.com</p>
+                <p class="mb-1"><strong>Телефон:</strong> +7 (000) 000-00-00</p>
+                <p class="mb-0"><strong>Адрес:</strong> г. Москва, учебный корпус, ауд. 101</p>
+            </div>
+        </div>
+        <div class="alert alert-info mb-0">
+            Все введённые данные проверяются на сервере с помощью атрибутов
+            <code>DataAnnotations</code>.
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
